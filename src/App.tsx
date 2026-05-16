@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { ShoppingBag, Menu, Phone, MapPin, Search, ChevronDown, Facebook, Instagram, Twitter } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { MODELS, CATEGORIES } from './data';
 import { ProductCard } from './components/ProductCard';
 import { QuoteDrawer } from './components/QuoteDrawer';
@@ -325,6 +326,7 @@ export default function App() {
   return (
     <QuoteProvider>
       <AppContent />
+      <Analytics />
     </QuoteProvider>
   );
 }
