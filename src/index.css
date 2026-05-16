@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1a1a1a;
+  --color-accent: #d4af37; /* Gold */
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+  direction: rtl;
+}
+
+body {
+  background-color: #fafafa;
+  color: #1a1a1a;
+  @apply font-sans;
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+}
+
+.text-gold {
+  color: #d4af37;
+}
+
+.bg-gold {
+  background-color: #d4af37;
+}
+
+.border-gold {
+  border-color: #d4af37;
+}
+

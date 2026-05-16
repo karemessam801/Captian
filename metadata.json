@@ -1,0 +1,10 @@
+{
+  "name": "الذهبية للأحذية - مصنع أحذية حريمي",
+  "description": "منصة احترافية لمصنع أحذية حريمي في مصر، مهيأة لتجار الجملة والمحلات لعرض الموديلات وطلب عروض أسعار.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,11 +1,13 @@
-<div align="center">
+# الذهبية للأحذية (Golden Shoes) - Factory App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Setup
+1. Define `GEMINI_API_KEY` in secrets.
+2. The app uses Express + Vite.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Requirements from Client
+To finalize the site, please provide:
+1. **Model Photos**: High-resolution images for each shoe model and color.
+2. **Category List**: Final list of categories (e.g., Boots, Heels, Sneakers).
+3. **Contact Info**: Exact address, phone numbers, and WhatsApp numbers.
+4. **Social Media Links**: Facebook, Instagram, etc.
+5. **Brand Assets**: High-resolution logo (PNG/SVG).
